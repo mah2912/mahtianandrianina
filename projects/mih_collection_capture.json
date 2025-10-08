@@ -1,0 +1,11 @@
+{
+  "project_name": "Mih Collection",
+  "description": "Application de gestion de stock, clients et fournisseurs avec interface moderne.",
+  "screenshots": [
+    "images/projects/mih-collection-login.webp",
+    "images/projects/mih-collection-register.webp"
+  ],
+  "url_demo": "https://mah2912.github.io/mih",
+  "url_github": "https://github.com/mah2912/mih"
+}
+

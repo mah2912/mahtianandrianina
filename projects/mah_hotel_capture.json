@@ -1,0 +1,11 @@
+{
+  "project_name": "Mah Hotel",
+  "description": "Application web de gestion hôtelière.",
+  "screenshots": [
+    "images/projects/mah-hotel-login.webp",
+    "images/projects/mah-hotel-register.webp"
+  ],
+  "url_demo": "https://mah2912.github.io/mah-hotel",
+  "url_github": "https://github.com/mah2912/mah-hotel"
+}
+
